@@ -6,3 +6,9 @@ updates:
       interval: weekly
       time: "06:00"
     open-pull-requests-limit: 10
+    ignore:
+      # HCSEC-2026-64: HashiCorp advises against automated upgrades of its
+      # software until its investigation ends
+      # (https://discuss.hashicorp.com/t/78844). Remove once it withdraws
+      # that advice.
+      - dependency-name: "hashicorp/*"
